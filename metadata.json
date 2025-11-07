@@ -1,0 +1,5 @@
+{
+  "name": "AI Mahsulot Katalogi Generatori",
+  "description": "Foydalanuvchi tomonidan kiritilgan toifaga asoslanib, mahsulot kataloglarini yaratish uchun Gemini AI dan foydalanadigan ilova. Sotuv va marketing jamoalari uchun ideal.",
+  "requestFramePermissions": []
+}
